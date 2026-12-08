@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { IconeFechar, IconeMenu } from "@/components/icones";
-import { JB_GESTAO_URL } from "@/lib/empresa";
+import { JB_GESTAO_URL, PORTAL_CLIENTE_URL } from "@/lib/empresa";
 
 const LINKS = [
   { href: "/#servicos", rotulo: "Serviços" },
@@ -32,6 +32,12 @@ export default function Cabecalho() {
               {l.rotulo}
             </a>
           ))}
+          <a
+            href={PORTAL_CLIENTE_URL}
+            className="rounded-lg border border-jb-navy px-4 py-2 font-display text-sm font-bold text-jb-navy transition hover:bg-jb-navy hover:text-white"
+          >
+            Portal do cliente
+          </a>
           <a
             href={JB_GESTAO_URL}
             className="rounded-lg bg-jb-orange px-4 py-2 font-display text-sm font-bold text-white shadow-jb transition hover:bg-jb-orange-600"
@@ -64,8 +70,14 @@ export default function Cabecalho() {
             </a>
           ))}
           <a
+            href={PORTAL_CLIENTE_URL}
+            className="mt-4 block rounded-lg border border-jb-navy px-4 py-2.5 text-center font-display text-sm font-bold text-jb-navy"
+          >
+            Portal do cliente
+          </a>
+          <a
             href={JB_GESTAO_URL}
-            className="mt-4 block rounded-lg bg-jb-orange px-4 py-2.5 text-center font-display text-sm font-bold text-white"
+            className="mt-3 block rounded-lg bg-jb-orange px-4 py-2.5 text-center font-display text-sm font-bold text-white"
           >
             Acessar o JB Gestão
           </a>

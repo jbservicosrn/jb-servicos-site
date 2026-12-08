@@ -4,6 +4,7 @@ import {
   EMPRESA_EMAIL,
   EMPRESA_NOME,
   JB_GESTAO_URL,
+  PORTAL_CLIENTE_URL,
 } from "@/lib/empresa";
 
 export default function Rodape() {
@@ -39,6 +40,11 @@ export default function Rodape() {
           <p>
             <a href={JB_GESTAO_URL} className="hover:text-white">
               Acessar o JB Gestão
+            </a>
+          </p>
+          <p>
+            <a href={PORTAL_CLIENTE_URL} className="hover:text-white">
+              Portal do cliente
             </a>
           </p>
           <p>
