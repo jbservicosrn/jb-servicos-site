@@ -351,6 +351,18 @@ Zona `jbservicosrn.com.br` usa o DNS do Registro.br. Entradas:
 Novos subdomínios: adicionar o domínio no projeto certo da Vercel (Settings →
 Domains) e copiar o valor que ela mostrar para uma entrada nova no Registro.br.
 
+## Portal do cliente (SisTER) em /sister (08/12/2026)
+
+- `www.jbservicosrn.com.br/sister` é o SisTER (repositório `jbservicosrn/sister`,
+  projeto `sister` na Vercel, endereço `sister-s9nu.vercel.app`). Este site só
+  repassa: `rewrites` em `next.config.mjs` mandam `/sister` e `/sister/...`
+  para lá; o SisTER roda com `basePath: "/sister"`. Não precisa de DNS novo.
+- Botão "Portal do cliente" no menu (computador e celular) e link no rodapé
+  (`PORTAL_CLIENTE_URL` em `empresa.ts`). `/sister` fica fora da busca
+  (`robots.ts`).
+- Nunca criar página em `/sister` neste site: o repasse tem prioridade só sobre
+  rotas que não existem aqui.
+
 ## Painel JB Gestão — o que foi feito a partir daqui (27–29/09/2026)
 
 - Domínio próprio `jb-gestao-cond.jbservicosrn.com.br` ligado ao projeto do
